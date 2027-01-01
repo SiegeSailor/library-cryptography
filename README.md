@@ -4,7 +4,11 @@
 [![Test](https://github.com/SiegeSailor/library-cryptography/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/SiegeSailor/library-cryptography/actions/workflows/test.yml)
 [![Release](https://github.com/SiegeSailor/library-cryptography/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/SiegeSailor/library-cryptography/actions/workflows/release.yml)
 
-Zero configuration needed. WebAssembly availability is determined at runtime, with a safe fallback to JavaScript with TypeScript support implemented. The library is production-ready, with a focus on security and performance, providing implementations for:
+Zero configuration needed. WebAssembly availability is determined at runtime, with a safe fallback to JavaScript with TypeScript support implemented. The library is production-ready, with a focus on security and performance.
+
+## Overview
+
+The library provides implementations for:
 
 | Algorithm                                                                     | JavaScript | TypeScript | WebAssembly |
 | ----------------------------------------------------------------------------- | ---------- | ---------- | ----------- |
@@ -31,7 +35,7 @@ And, a CLI is available to interact with these algorithms and demonstrate the 3 
 
 The package is available on NPM:
 
-```bash
+```shell
 npm install @siegesailor/cryptography
 ```
 
@@ -49,7 +53,11 @@ Tested and compatible Node.js versions:
 - `18.0.0`
 - `25.2.1`
 
-## Use as a Library
+## Usage
+
+Import the functions into your code, or run the CLI without installing anything.
+
+### Library
 
 You can use it in ESM:
 
@@ -75,12 +83,20 @@ const {
 } = require("@siegesailor/cryptography");
 ```
 
-## Use as a CLI
+### CLI
 
 ![CLI](./images/CLI.png)
 
 Run directly with NPX:
 
-```bash
+```shell
 npx @siegesailor/cryptography
 ```
+
+## Documentation
+
+[`CONTRIBUTING.md`](./CONTRIBUTING.md) explains how to work on the library, and [`SECURITY.md`](./SECURITY.md) how to report a vulnerability.
+
+## License
+
+This repository is released under the [MIT](./LICENSE.md) license.
